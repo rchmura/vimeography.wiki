@@ -1,0 +1,59 @@
+## Plugin Conflicts
+### SEO Friendly Images
+
+Stripping the HTML5 data-attributes off of the Vimeography markup, causing the oEmbed video loading to fail.
+### Grand flash album
+
+Causes weird chromeless popup on fancybox themes
+### Font
+
+mangles ajax response with custom added javascript
+### Gallery Plugin
+
+Old, outdated version of Fancybox that cannot be deregistered by conventional means
+### VidAnalytic
+
+Causes incorrectly sized videos on Bugsauce embed.
+### 'universal shortcode'
+
+It was adding <p> tags directly int the JS sript... 
+### Jetpack!
+
+As soon as I turned it off they reverted to normal. This client has a justified image gallery that he uses for photos - it only uses certain lightboxes and the jetpack carousel is one of them - possibly the culprit?
+### Plugin WP Slimstat https://wordpress.org/plugins/wp-slimstat/
+
+Causes Fancybox videos to link to the Vimeo page instead of play in the fancybox
+### Ultimate Addons for Visual Composer
+
+plugin has two settings - Optimized CSS and Optimized JS - when I turn off Optimized CSS - everything seems to work.
+## Theme Conflicts
+### ProPhoto
+
+Can be identified by the use of the `.ov-done` class during lazyload on images.
+
+User should visit
+?page=pp-customize&area=content#content
+
+and disabling the Lazy Load images feature:
+## Salient
+
+http://themeforest.net/item/salient-responsive-multipurpose-theme/4363266
+
+Salient Options > Page Transitions > Disable Fade Out On Click (Checked)
+## child-theme of the Enfold theme by Kriese.
+
+ I used a plugin called Asset Queue Manager to dequeue the theme's froogaloop script. 
+# Enfold
+
+there was an auto popup function that creates a modal for any media that is clicked on
+
+deleted  a:regex(href, .vimeo.com/[0-9]) ,
+
+and now it is working fine
+
+var defaults = {
+                groups          :   ['.avia-slideshow', '.avia-gallery', '.portfolio-preview-image', '.portfolio-preview-content', '.isotope', '.post-entry', '.sidebar', '#main', '.main_menu'], 
+                autolinkElements:   'a.lightbox, a[rel^="prettyPhoto"], a[rel^="lightbox"], a[href$=jpg], a[href$=png], a[href$=gif], a[href$=jpeg], a[href_=".jpg?"], a[href_=".png?"], a[href_=".gif?"], a[href_=".jpeg?"], a[href$=".mov"] , a[href$=".swf"] , a:regex(href, .vimeo.com/[0-9]) , a[href_="youtube.com/watch"] , a[href_="screenr.com"], a[href_="iframe=true"]',
+                videoElements   :   'a[href$=".mov"] , a[href$=".swf"] , a:regex(href, .vimeo.com/[0-9]) , a[href_="youtube.com/watch"] , a[href_="screenr.com"], a[href_="iframe=true"]',
+                exclude         :   '.noLightbox, .noLightbox a, .fakeLightbox, .lightbox-added, a[href*="dropbox.com"]',
+            },
