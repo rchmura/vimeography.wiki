@@ -1,4 +1,7 @@
 ## Plugin Conflicts
+### Shareaholic
+Timber theme forwards directly to Vimeo page after popping up for a second
+
 ### SEO Friendly Images
 
 Stripping the HTML5 data-attributes off of the Vimeography markup, causing the oEmbed video loading to fail.
