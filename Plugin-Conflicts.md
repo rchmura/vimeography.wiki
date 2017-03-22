@@ -46,17 +46,18 @@ Salient Options > Page Transitions > Disable Fade Out On Click (Checked)
 ## child-theme of the Enfold theme by Kriese.
 
  I used a plugin called Asset Queue Manager to dequeue the theme's froogaloop script. 
-# Enfold
+## Enfold
+Conflict can be identified by multiple popups on the page, a `mfp-popup` class on the second popup, or determining if the page is loading `/wp-content/themes/enfold/js/avia.js`
 
-there was an auto popup function that creates a modal for any media that is clicked on
+There is an auto popup function that creates a modal for any media that is clicked on.
 
-deleted  a:regex(href, .vimeo.com/[0-9]) ,
+This can be corrected by deleting `a:regex(href, .vimeo.com/[0-9]) ,` from the following code block:
 
-and now it is working fine
-
+```
 var defaults = {
                 groups          :   ['.avia-slideshow', '.avia-gallery', '.portfolio-preview-image', '.portfolio-preview-content', '.isotope', '.post-entry', '.sidebar', '#main', '.main_menu'], 
                 autolinkElements:   'a.lightbox, a[rel^="prettyPhoto"], a[rel^="lightbox"], a[href$=jpg], a[href$=png], a[href$=gif], a[href$=jpeg], a[href_=".jpg?"], a[href_=".png?"], a[href_=".gif?"], a[href_=".jpeg?"], a[href$=".mov"] , a[href$=".swf"] , a:regex(href, .vimeo.com/[0-9]) , a[href_="youtube.com/watch"] , a[href_="screenr.com"], a[href_="iframe=true"]',
                 videoElements   :   'a[href$=".mov"] , a[href$=".swf"] , a:regex(href, .vimeo.com/[0-9]) , a[href_="youtube.com/watch"] , a[href_="screenr.com"], a[href_="iframe=true"]',
                 exclude         :   '.noLightbox, .noLightbox a, .fakeLightbox, .lightbox-added, a[href*="dropbox.com"]',
             },
+```
