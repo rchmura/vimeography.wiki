@@ -1,4 +1,7 @@
 ## Plugin Conflicts
+### Page Builder by SiteOrigin
+I put the shortcode and other text in a SiteOrigin Editor it's not working, but when I put in the same Editor but on its own it works.
+
 ### Shareaholic
 Timber theme forwards directly to Vimeo page after popping up for a second
 
