@@ -32,6 +32,10 @@ Causes Fancybox videos to link to the Vimeo page instead of play in the fancybox
 ### Ultimate Addons for Visual Composer
 
 plugin has two settings - Optimized CSS and Optimized JS - when I turn off Optimized CSS - everything seems to work.
+
+### Fast Velocity Minify
+After some work with VFM's logs, I noticed that it was minifying and optimizing the bugsauce.css file. I added this to VFM's exclude list and the test page is working perfectly now! I was also able to remove the two .videowrapper directives from my theme's css file.
+
 ## Theme Conflicts
 ### ProPhoto
 
