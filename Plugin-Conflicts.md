@@ -36,6 +36,10 @@ plugin has two settings - Optimized CSS and Optimized JS - when I turn off Optim
 ### Fast Velocity Minify
 After some work with VFM's logs, I noticed that it was minifying and optimizing the bugsauce.css file. I added this to VFM's exclude list and the test page is working perfectly now! I was also able to remove the two .videowrapper directives from my theme's css file.
 
+### Google Analytics Dashboard for WP (GADWP)
+
+Playlister clicks forward straight to Vimeo. I just started deactivated it and now it works.
+
 ## Theme Conflicts
 ### ProPhoto
 
