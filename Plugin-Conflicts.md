@@ -62,7 +62,7 @@ Conflict can be identified by multiple popups on the page, a `mfp-popup` class o
 
 There is an auto popup function that creates a modal for any media that is clicked on.
 
-Try to disable the Lightbox Modal Window option in the the Enfold > Theme Options panel.
+Try to disable the **Lightbox Modal Window** checkbox option at the bottom of the **Enfold > Theme Options** panel.
 
 This can be corrected by deleting `a:regex(href, .vimeo.com/[0-9]) ,` from the following code block:
 
