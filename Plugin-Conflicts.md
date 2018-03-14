@@ -26,6 +26,9 @@ It was adding <p> tags directly int the JS sript...
 ### Jetpack!
 
 As soon as I turned it off they reverted to normal. This client has a justified image gallery that he uses for photos - it only uses certain lightboxes and the jetpack carousel is one of them - possibly the culprit?
+
+In Jetpack Settings, under the "Speed up your Site" section, make sure the "Serve images from our servers" setting is disabled
+
 ### Plugin WP Slimstat https://wordpress.org/plugins/wp-slimstat/
 
 Causes Fancybox videos to link to the Vimeo page instead of play in the fancybox
