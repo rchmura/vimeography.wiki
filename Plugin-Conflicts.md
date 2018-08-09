@@ -57,6 +57,27 @@ and disabling the Lazy Load images feature:
 http://themeforest.net/item/salient-responsive-multipurpose-theme/4363266
 
 Salient Options > Page Transitions > Disable Fade Out On Click (Checked)
+
+The Salient WordPress theme is using some code that is conflicting with the Vimeography plugin. The offending code is on line 146 of this file: https://domain.com/wp-content/themes/salient/js/init.js and looks like this:
+
+		//video
+		$('a.magnific-popup.nectar_video_lightbox, .magnific_nectar_video_lightbox a.link_text, .swiper-slide a[href*=youtube], .swiper-slide a[href*=vimeo], .nectar-video-box a.full-link.magnific-popup').magnificPopup({ 
+			type: 'iframe', 
+			fixedContentPos: false,
+		    mainClass: 'mfp-zoom-in', 
+		    removalDelay: 400 
+		});
+
+Are you able to connect to your site via FTP? If so, try opening the file located at wp-content/themes/salient/js/init.js and modifying that code so instead, it looks like this:
+
+		//video
+		$('a.magnific-popup.nectar_video_lightbox, .magnific_nectar_video_lightbox a.link_text, .swiper-slide a[href*=youtube], .nectar-video-box a.full-link.magnific-popup').magnificPopup({ 
+			type: 'iframe', 
+			fixedContentPos: false,
+		    mainClass: 'mfp-zoom-in', 
+		    removalDelay: 400 
+		});
+
 ## child-theme of the Enfold theme by Kriese.
 
  I used a plugin called Asset Queue Manager to dequeue the theme's froogaloop script. 
