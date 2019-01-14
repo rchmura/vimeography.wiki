@@ -43,6 +43,9 @@ After some work with VFM's logs, I noticed that it was minifying and optimizing 
 
 Playlister clicks forward straight to Vimeo. I just started deactivated it and now it works.
 
+## FooBox Premium
+I figured out why the videos weren't downloading. I use FooBox Premium for my site's lightbox function and it was configured to convert all media links to lightboxes instead of honoring the download function. Fortunately, the plugin has a per-page toggle to disable it. Once I did, the Download links resumed working as normal. 
+
 ## Theme Conflicts
 ### ProPhoto
 
