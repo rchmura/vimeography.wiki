@@ -59,7 +59,8 @@ and disabling the Lazy Load images feature:
 
 http://themeforest.net/item/salient-responsive-multipurpose-theme/4363266
 
-Salient Options > Page Transitions > Disable Fade Out On Click (Checked)
+1.) Try going to Salient Options > Page Transitions > Disable Fade Out On Click (Checked)
+2.) Try going to Salient -> General Settings -> Functionality -> 'Theme Lightbox' set to anything besides Magnific
 
 The Salient WordPress theme is using some code that is conflicting with the Vimeography plugin. The offending code is on line 146 of this file: https://domain.com/wp-content/themes/salient/js/init.js and looks like this:
 
