@@ -1,4 +1,12 @@
 ## Plugin Conflicts
+
+### Smush
+It seems that the issue is with iframe lazy load and once I disabled that the videos started loading again.
+
+Try going to Smush > Dashboard > Lazy Load tab and in there uncheck the box for iframe
+
+Save the settings, clear any caching you might have on site and see if the videos are loading properly after that.
+
 ### Page Builder by SiteOrigin
 I put the shortcode and other text in a SiteOrigin Editor it's not working, but when I put in the same Editor but on its own it works.
 
