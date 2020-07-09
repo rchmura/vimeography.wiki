@@ -1,5 +1,13 @@
 ## Plugin Conflicts
 
+### BWP Minify
+
+Better WordPress Minify plugin causes some issues with our scripts that come with Vimeography.
+
+Add our scripts to the Do Not Minify list on this page /wp-admin/admin.php?page=bwp_minify_manage
+
+Click the manage enqueued files tab, click select next to each of the vimeography scripts, then choose `not minify` from the options that appear. Save Changes and you should be all set.
+
 ### Smush
 It seems that the issue is with iframe lazy load and once I disabled that the videos started loading again.
 
